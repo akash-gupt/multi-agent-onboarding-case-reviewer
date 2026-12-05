@@ -1,0 +1,57 @@
+{
+  "title": "Uploaded synthetic — Farah Quinn",
+  "packet": {
+    "customerProfile": {
+      "fullName": "Farah Quinn",
+      "dateOfBirth": "1995-02-14",
+      "nationality": "IE",
+      "email": "farah.quinn.synthetic@example.com",
+      "phone": "+44 7700 900199",
+      "customerType": "retail"
+    },
+    "identity": {
+      "idType": "passport",
+      "idNumber": "SYN-P-9009",
+      "idCountry": "IE",
+      "idExpiry": "2031-02-14",
+      "nameOnId": "Farah Quinn",
+      "dobOnId": "1995-02-14"
+    },
+    "address": {
+      "line1": "9 Upload Close",
+      "city": "Edinburgh",
+      "postcode": "EH1 1YZ",
+      "country": "GB",
+      "yearsAtAddress": 2
+    },
+    "employment": {
+      "status": "employed",
+      "employerOrCompany": "Upload Demo Co",
+      "occupation": "Designer",
+      "annualIncomeGbp": 52000
+    },
+    "documents": [
+      {
+        "type": "passport_or_national_id",
+        "filename": "farah_passport.pdf",
+        "status": "provided",
+        "claimedName": "Farah Quinn",
+        "claimedDob": "1995-02-14"
+      },
+      {
+        "type": "proof_of_address",
+        "filename": "farah_address.pdf",
+        "status": "provided",
+        "claimedName": "Farah Quinn"
+      }
+    ],
+    "riskIndicators": {
+      "pepFlag": false,
+      "sanctionsFlag": false,
+      "adverseMediaFlag": false,
+      "countryRiskScore": 18,
+      "productRiskScore": 22,
+      "sourceOfFundsClarity": "clear"
+    }
+  }
+}
